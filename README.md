@@ -1,5 +1,7 @@
 # Curso de iniciación de React
 
+Ejercicios del curso de React de [DevTalles](https://devtalles.com/), impartido por [Fernando Herrera](https://github.com/Klerith).
+
 En este curso hemos instalado React con Vite utilizando el ```npm create vite``` teniendo en cuenta que estas clases son con JS, es decir la configuración debe ser con JS y no con TypeScript.
 
 Viendo el código se debería intuir la las acciones que hemos realizado, aún así si hay dudas me podéis escribir [un mail]('mailto:hola@javilazaro.es').
